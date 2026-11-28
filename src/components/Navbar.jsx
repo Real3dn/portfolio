@@ -16,6 +16,8 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
   const { darkMode, toggleTheme } = useTheme()
   const location = useLocation()
+  // Treat /projects/ and /projects as the same page
+  const currentPath = location.pathname.length > 1 ? location.pathname.replace(/\/+$/, '') : location.pathname
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 10)
@@ -51,7 +53,7 @@ export default function Navbar() {
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-7" aria-label="Main navigation">
             {navLinks.map((link) => {
-              const isActive = location.pathname === link.path
+              const isActive = currentPath === link.path
               return (
                 <Link
                   key={link.path}
@@ -118,7 +120,7 @@ export default function Navbar() {
           >
             <nav className="px-4 py-3 space-y-1" aria-label="Mobile navigation">
               {navLinks.map((link) => {
-                const isActive = location.pathname === link.path
+                const isActive = currentPath === link.path
                 return (
                   <Link
                     key={link.path}

@@ -4,11 +4,18 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2318181b'/%3E%3Cpath d='M9 23V9h4.5c2.5 0 4.5 1.5 4.5 4s-2 4-4.5 4H12v6H9zm3-8.5h1.5c1.2 0 2-.7 2-1.5s-.8-1.5-2-1.5H12v3zm4.5 8.5l3.5-5.5H23l-3.5 5.5h-2.5z' fill='%23ffffff'/%3E%3C/svg%3E" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Adnan Al-Qaba | Full-Stack Web Developer & Computer Engineer</title>
-    <meta name="description" content="Portfolio of Adnan Al-Qaba (Real3dn), Computer Engineer and Full-Stack Web Developer specializing in React, Python (Flask & Django), and database systems." />
+    <script>
+      // Apply the saved theme before first paint to avoid a light-theme flash.
+      try {
+        if (JSON.parse(localStorage.getItem('darkMode')) === true) {
+          document.documentElement.classList.add('dark')
+        }
+      } catch (e) {}
+    </script>
+    <!--seo-head-->
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

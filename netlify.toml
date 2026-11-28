@@ -8,8 +8,5 @@
   to = "/screenshots/:splat"
   status = 200
 
-# SPA fallback
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+# No SPA catch-all: every route is prerendered to its own HTML file, and
+# Netlify serves 404.html (with a real 404 status) for unknown URLs.
