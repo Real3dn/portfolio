@@ -11,16 +11,6 @@ import digitalaquariumImg from '../assets/screenshots/digitalaquarium.webp'
 
 export const projects = [
   {
-    id: 1,
-    title: 'MenuFlow IQ',
-    category: 'Restaurant Platform',
-    description: 'Bilingual restaurant ordering platform with dual-currency support (IQD / USD), WhatsApp dispatch, and live Kitchen Display interface.',
-    screenshot: menuflowImg,
-    technologies: ['JavaScript', 'HTML5 Canvas', 'Web Audio API', 'Vite'],
-    github: 'https://github.com/Real3dn/menuflow-iq-saas',
-    live: null,
-  },
-  {
     id: 2,
     title: 'Event Booking System',
     category: 'Full-Stack Management',
@@ -41,6 +31,16 @@ export const projects = [
     live: 'https://financialschoolmanagement.vercel.app',
   },
 
+  {
+    id: 7,
+    title: 'What To Watch',
+    category: 'Media Discovery',
+    description: 'Media discovery client querying RESTful APIs with filtering, search categorization, and local favorites.',
+    screenshot: whattowatch,
+    technologies: ['React', 'RESTful API', 'SQLite'],
+    github: 'https://github.com/Real3dn/WhatToWatch',
+    live: 'https://whattowatch-lac.vercel.app/',
+  },
   {
     id: 4,
     title: 'Pro Exam',
@@ -72,16 +72,6 @@ export const projects = [
     live: null,
   },
   {
-    id: 7,
-    title: 'What To Watch',
-    category: 'Media Discovery',
-    description: 'Media discovery client querying RESTful APIs with filtering, search categorization, and local favorites.',
-    screenshot: whattowatch,
-    technologies: ['React', 'RESTful API', 'SQLite'],
-    github: 'https://github.com/Real3dn/WhatToWatch',
-    live: null,
-  },
-  {
     id: 8,
     title: 'Digital Aquarium',
     category: 'Simulation',
@@ -89,6 +79,16 @@ export const projects = [
     screenshot: digitalaquariumImg,
     technologies: ['Python'],
     github: 'https://github.com/Real3dn/digital-aquarium',
+    live: null,
+  },
+  {
+    id: 1,
+    title: 'MenuFlow IQ',
+    category: 'Restaurant Platform',
+    description: 'Bilingual restaurant ordering platform with dual-currency support (IQD / USD), WhatsApp dispatch, and live Kitchen Display interface.',
+    screenshot: menuflowImg,
+    technologies: ['JavaScript', 'HTML5 Canvas', 'Web Audio API', 'Vite'],
+    github: 'https://github.com/Real3dn/menuflow-iq-saas',
     live: null,
   },
     {
